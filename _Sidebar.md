@@ -16,6 +16,7 @@
 **For creators**
 
 - [Adding Weapons](Adding-Weapons)
+- [Making a Pull Request](Making-a-Pull-Request)
 
 ----
 

@@ -132,7 +132,11 @@ It checks every folder:
 Want a different position or length on screen, or something done with other clips (like `idle`)?
 Ask the developers.
 
-## 7. Credits
+## 7. Getting it in
+
+Through a pull request: see [Making a Pull Request](Making-a-Pull-Request).
+
+## 8. Credits
 
 Say in your PR or message what is whose and under which licence. It goes into `CREDITS.md` and
 `ASSETS.md`.

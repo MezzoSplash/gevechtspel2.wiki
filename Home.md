@@ -29,6 +29,7 @@
 | [Building from Source](Building-from-Source) | Godot 4.7, `run.sh`, headless checks, exports |
 | [Troubleshooting](Troubleshooting) | Can't join, won't start, low FPS, forgot a key |
 | [Adding Weapons](Adding-Weapons) | For artists: where a weapon's model, muzzle flash, animations and sounds go |
+| [Making a Pull Request](Making-a-Pull-Request) | For artists: getting your files into the game with GitHub Desktop |
 
 ---
 
