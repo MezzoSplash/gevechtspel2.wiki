@@ -4,7 +4,7 @@ Everything is peer-to-peer-hosted or dedicated-server hosted; there is no centra
 
 ## Version rule
 
-Every peer must run the **same version** as the server, down to the net version baked into the build. If they differ the server refuses you with a message instead of letting you join a broken match. When a release changes map collision or anything on the wire, the net version is bumped — 0.5.10 clients cannot join a 0.5.11 server, and that is on purpose.
+Every peer must run the **same version** as the server, down to the net version baked into the build. If they differ the server refuses you with a message instead of letting you join a broken match. When a release changes map collision or anything on the wire, the net version is bumped — 0.5.19 clients cannot join a 0.5.20 server, and that is on purpose.
 
 Check the version in the menu / title bar before you report "it won't connect".
 
@@ -18,7 +18,7 @@ On team modes a listen host gets two bot rows: **Bots with you** and **Bots agai
 
 **Multiplayer → Join** has three ways in:
 
-1. **Server list** — the game lists known servers with status, ping and player count. **Refresh** re-queries.
+1. **Server list** — your saved servers plus any found on the LAN, each with status, ping and player count. Type an address and a name and press **Save to list** to keep one; click a server to fill in its address, double-click (or **Join**) to connect. **Refresh** re-queries.
 2. **Find LAN** — scans your local network for servers, no typing. This is the one to use at home.
 3. **Direct connect** — type the IP (or hostname) in the address field and the port next to it, then **Join**. A **Recent servers** dropdown under the row fills both fields for you; picking one that includes a port sets both.
 

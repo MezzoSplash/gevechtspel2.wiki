@@ -30,10 +30,11 @@ The match authority decides every trick from what it knows about both pawns at t
 | `WALL JUMP KILL` | 200 | you wall jumped within 1.2 s and are still in the air |
 | `DIVE KILL` | 150 | you were diving |
 | `ROLL KILL` | 125 | you were rolling out of a dive (or just did) |
-| `LOS` | 175 | melee kill with the hands streak |
+| `GRAPPLE KILL` | 175 | you were on the grapple rope, or let go of it within 0.5 s (not together with `AIRSHOT`) |
+| `LOS` | 175 | melee kill with the hands streak while your body is still moving fast (12 m/s or more) |
 | `LOS LONG` | 350 | the same, snapped in from 25 m or more |
 
-Grenade kills earn no tricks at all. The throwing knife is in no gun list — it has `YEET` and nothing else.
+The movement tricks (surf, drop, wallrun, wall jump, dive, roll, grapple) count for every gun, melee and the Shank. Grenade kills earn no tricks at all. The throwing knife is in no gun list — it has `YEET` and nothing else.
 
 ## Speed strips: `LINE`
 
@@ -43,7 +44,7 @@ Crossing a speed strip above 13.5 m/s pays `LINE` (100). Crossing a **different*
 
 Movement builds a combo, a kill lands it:
 
-- **Moves and their points:** wallrun 60, wall jump 80, wall to wall 120, dive 60, roll 40, slide 30, surf 70, long air time 40.
+- **Moves and their points:** wallrun 60, wall jump 80, wall to wall 120, dive 60, roll 40, grapple 60, slide 30, surf 70, long air time (1 s or more) 40.
 - Each **new** move adds **+0.5×** to the multiplier, up to **×6**. Repeating a move you used within your last three moves is worth half and adds no multiplier.
 - Every move refills a **3 s bar**. The bar running out or dying **bails** the combo and you lose all of it.
 - A **kill** before the bar empties **lands** it: `points × multiplier`, plus that kill's own tricks, in one award and one popup.

@@ -19,7 +19,7 @@ From an exported build, run the binary with `-- --server --port 7777` instead of
 | Option | Values | Default |
 | --- | --- | --- |
 | `--port <n>` | UDP port, status is `n + 1` | `7777` |
-| `--map <id>` | `townhouses`, `foundry`, `rooftops`, `quay`, `skyline` (or 1–5) | `townhouses` |
+| `--map <id>` | `townhouses`, `foundry`, `quay`, `skyline` (or 1–4) | `townhouses` |
 | `--mode <id>` | `tdm`, `ffa`, `style-tdm`, `style-ffa`, `gungame`, `ctf` (aliases like `gg` work) | `tdm` |
 | `--kills <n>` | 5–50 (style modes: style rate in hundreds per minute) | mode default |
 | `--style <n>` | style modes: total style to win, e.g. `25000`, converted to a per-minute rate | — |

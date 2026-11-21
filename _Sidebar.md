@@ -13,6 +13,10 @@
 - [Building from Source](Building-from-Source)
 - [Troubleshooting](Troubleshooting)
 
+**For creators**
+
+- [Adding Weapons](Adding-Weapons)
+
 ----
 
 - [Repo](https://github.com/MezzoSplash/gevechtspel2)

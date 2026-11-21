@@ -44,7 +44,7 @@ The ladder, first to last:
 
 It ends on the pistol on purpose: the hardest gun to close a round with.
 
-- A **melee (knife) kill** sends the *victim* back one step — it does not promote the killer.
+- A **melee or Shank kill** sends the *victim* back one step — it does not promote the killer.
 - **Suicide** (your own grenade, your own RC-XD, falling off the map) sets you back one step.
 - Grenade and RC-XD kills move nobody.
 - The win condition is a ladder step, so the Kills row is hidden in the menu.

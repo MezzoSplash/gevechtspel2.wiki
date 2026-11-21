@@ -14,13 +14,14 @@ Every binding can be changed in **Settings → Controls**. The table is the defa
 | Dive | **Shift + Ctrl**, then **Space** (jump out of a slide), or crouch in the air while sprinting |
 | Wallrun | sprint + forward **in the air** alongside a wall |
 | Wall jump | **Space** during a wallrun |
+| Grapple | **V** or **Mouse 4** (thumb button), hold to pull |
 | Fire | **Left mouse** |
 | Aim / scope | **Right mouse** |
 | Reload | **R** |
 | Switch weapon | **Q**, or **1**–**4** |
 | Frag grenade | **G** |
 | Throwing knife | **F** |
-| Melee | **E** |
+| Melee (or stab with the Shank) | **E** |
 | Scorestreak slot / use | **Up** / **Down**, then **Enter** |
 | Chat | **T** |
 | Scoreboard (hold) | **Tab** |
@@ -55,11 +56,17 @@ Surf lines are the fastest routes on every map, and most of them end on a **spee
 
 Requirements: you are airborne, holding sprint and forward, moving at least 6.5 m/s along a wall, and the surface is flat enough to count as a wall. You get 3 wallruns per airtime, and a run lasts up to 1.25 s while sinking slowly. Press jump to wall jump: 6.5 m/s away from the wall, 7.0 m/s up. There is 0.15 s of coyote time after leaving the wall.
 
-A new wallrun within 1.6 s of a wall jump is a **WALL TO WALL** (75 style, and it feeds the combo multiplier).
+A new wallrun within 1.6 s of a wall jump is a **WALL TO WALL**: a combo move worth 120 instead of a plain wallrun's 60.
 
 ### Dive and roll
 
-Dive is the aggressive option: 1.9 m/s of extra horizontal speed that fades over 0.5 s, up to 15 m/s. Landing from a dive rolls you out — 0.55 s of low friction and 1.5 s of surf-style speed carry, so the speed survives the landing. Kills during a dive pay `DIVE KILL` (150), kills during the roll pay `ROLL KILL` (125).
+Dive is the aggressive option: jump out of a slide, or press crouch in the air while sprinting at 6 m/s or more. It adds 1.9 m/s of extra horizontal speed that fades over 0.5 s, up to 15 m/s. Landing from a dive rolls you out — 0.55 s of low friction and 1.5 s of surf-style speed carry, so the speed survives the landing. The first 0.3 s of a roll ignores a jump (the press is kept for when the lock ends), and a jump out of a roll drops you to sprint speed: rolling it out is what keeps the speed. Kills during a dive pay `DIVE KILL` (150), kills during the roll pay `ROLL KILL` (125).
+
+### Grapple
+
+Press **V** (or the thumb button, **Mouse 4**) to fire a line from your eye, up to 32 m. If it hits something it anchors and pulls you in while you hold the key, up to 22 m/s; from the floor it lifts you off first so friction doesn't eat the pull. It ends when you let go, arrive, run out of time (1.6 s), start a wallrun or dive, die, or something cuts the line. **You keep your speed when you let go** — the release is the move. 3 s cooldown from the start of a pull (0.35 s after a miss).
+
+Everyone sees the rope from your left hand. A kill on the rope (or within 0.5 s of letting go) pays `GRAPPLE KILL` (175), and the pull is a combo move (60). Bots don't grapple yet.
 
 ### Slide
 

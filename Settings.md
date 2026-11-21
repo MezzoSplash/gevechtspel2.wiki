@@ -12,7 +12,7 @@ Open from the main menu or the pause menu (**Esc**). Six tabs: **Game**, **Graph
 **Display**
 
 - **Window** — Windowed, Borderless or Fullscreen. Borderless uses the monitor's own resolution.
-- **Resolution** — presets from 1280×720 up to 3840×2160, plus ultrawide (2560×1080, 3440×1440); your monitor's resolution is added when it isn't in the list
+- **Resolution** — presets from 1280×720 up to 3840×2160, plus ultrawide (2560×1080, 3440×1440); your monitor's resolution is added when it isn't in the list. Your pick is kept even if the game starts on a smaller second monitor; it is only replaced when no connected monitor can show it.
 - **VSync** — follows the monitor
 - **Max FPS** — 0–360 (Unlimited = no cap)
 - **FOV** — 70–110
@@ -23,6 +23,7 @@ Open from the main menu or the pause menu (**Esc**). Six tabs: **Game**, **Graph
 - **Antialiasing** — Off, 2×, 4×, 8× MSAA
 - **Graphics** — quality preset. *Low* drops SSAO, glow, fog and wall detail for the most FPS.
 - **Shadows** — Auto follows the Graphics preset, or pick a level yourself
+- **Renderer (next start)** — Auto (what the build was made with), Forward+, Mobile or Compatibility. Godot can't switch renderer while running, so the game restarts once to apply it. Mobile and Compatibility are lighter and can be a lot faster on a weak GPU.
 
 ## Controls
 
@@ -58,7 +59,9 @@ Four sliders, and the enemy slider is the important one:
 
 - **Minimap**
 - **Kill feed**
-- **FPS counter**
+- **Perf overlay** — Off, FPS, FPS + frame time, or Full (adds CPU time, physics, draw calls, renderer and GPU, with a hint when something looks off)
+
+The **speed meter** above your health is always on and has no setting: your horizontal speed as a big number, with the meter's seam filling up to 24 m/s and a notch at sprint speed. Past sprint the number turns ice and a small chip names the move you are in — WALLRUN, DIVE, SLIDE or SURF. It hides while you are dead and during the final killcam.
 
 ## Access
 
